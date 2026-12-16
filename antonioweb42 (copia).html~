@@ -1,0 +1,103 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <!-- Enlace a la hoja de estilos y configuración básica -->
+ <link rel="stylesheet" href="estilos.css">
+  <meta charset="UTF-8">
+   <title>Mis hobbies ANT</title>
+</head>
+<!-- ENCABEZADO PRINCIPAL -->
+<header id="inicio"><h1>Mis hobbies</h1></header>
+
+<!-- MENÚ DE NAVEGACIÓN -->
+<nav>
+  <a href="#hobie 1">Música</a>
+  <a href="#hobie 2">Gimnasio</a>
+  <a href="#hobie 3">Historia</a>
+  <a href="#tabla">Preferencias</a>
+</nav>
+<main>
+</main>
+
+  <!-- Título principal -->
+  <h1>Mis hobbies y aficiones</h1>
+  <p>Esta es mi primera página web.</p>
+  <p>Aquí comparto información sobre <strong>Música</strong>, <strong>Gimnasio</strong> y <strong>Historia</strong>.</p>
+
+
+  <!-- SECCIÓN 1 -->
+  <section id="hobie 1"><h2>Música</h2></section>
+  <p>Escucho música de forma diaria.</p>
+  <h3>Géneros musicales que más escucho</h3>
+  <ul>
+    <li>Rock</li>
+    <li>Pop</li>
+    <li>Punk</li>
+  </ul>
+  <img src="imagenes/Portadamusica.jpg"
+ alt="Portada de un album de un grupo que me gusta">
+  
+  <!-- SECCIÓN 2 -->
+  <section id="hobie 2"><h2>Gimnasio</h2></section>
+  <p>Me gusta ir al menos tres veces a la semana aunque con los estudios y el trabajo no puedo.</p>
+  <h3>Mis dias favoritos</h3>
+  <ol>
+    <li>espalda y biceps</li>
+    <li>pecho, hombro y triceps</li>
+    <li>brazo</li>
+  </ol>
+  <img src="imagenes/fitnesspark.webp"
+ alt="Mi gimnasio">
+
+  <!-- SECCIÓN -->
+  <section id="hobie 3"><h2>Historia</h2></section>
+  <p>Me gusta ver videos sobre historia y conocerla.</p>
+  <h3>"paises" historicos favoritos</h3>
+  <ul>
+    <li>Imperio Español</li>
+    <li>Imperio Romano</li>
+    <li>Imperio Bizantino</li>
+  </ul>
+ <img src="imagenes/Iesp.jpg"
+ alt="una imagen">
+<a href="https://traslaultimafrontera.com/la-leyenda-negra-espanola-origen-desarrollo-y-realidad/" target="_blank">Tras la última frontera</a>.</p>
+
+  <!-- SECCIÓN 4: TABLA DE PREFERENCIAS -->
+  <section id="tabla">
+    <h2>Mis preferencias</h2>
+    <table>
+      <tr>
+        <th>Afición</th>
+        <th>Frecuencia</th>
+        <th>Valoración</th>
+      </tr>
+      <tr>
+        <td>Música</td>
+        <td>Diariamente</td>
+        <td>5/5</td>
+      </tr>
+      <tr>
+        <td>Gimnasio</td>
+        <td>Cuando puedo y Vacaciones</td>
+        <td>4/5</td>
+      </tr>
+      <tr>
+        <td>Historia</td>
+        <td>Diariamente</td>
+        <td>5/5</td>
+      </tr>
+    </table>
+  </section>
+
+  <!-- BOTÓN REGRESO AL INICIO -->
+  <p class="volver">
+    <a href="#inicio" class="boton-inicio"> Volver al inicio</a>
+  </p>
+  <!-- PIE DE PÁGINA -->
+<footer><p>Web realizada en TICO</p></footer>
+<body>
+
+</body>
+</html>
